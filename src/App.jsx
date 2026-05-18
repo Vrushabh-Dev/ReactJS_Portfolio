@@ -1,7 +1,21 @@
+import Contact from "./Components/Contact/Contact";
+import Footer from "./Components/Footer/Footer";
+import Intro from "./Components/Intro/Intro";
+import Navbar from "./Components/Navbar/Navbar";
+import Skills from "./Components/Skills/Skills";
+import Works from "./Components/Works/Works";
+
 const App = () => {
   return (
     <>
-      <h1>App</h1>
+    <div className="App">
+      <Navbar/>
+      <Intro/>
+      <Skills/>
+      <Works/>
+      <Contact/>
+      <Footer/>
+    </div>
     </>
   )
 }
